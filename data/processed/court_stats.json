@@ -1,18 +1,18 @@
 {
   "source": "Landgericht Bremen",
-  "n_cases_since_2024": 114,
+  "n_cases_since_2024": 115,
   "n_matched_to_incidents": 1,
   "outcome_stage_counts": {
-    "auftakt": 109,
+    "auftakt": 110,
     "rechtskraft": 4,
     "urteilstermin": 1
   },
   "category_counts": {
+    "Raub": 51,
     "Koerperverletzung": 26,
     "Toetungsdelikt": 5,
     "Drogendelikt": 18,
     "Waffendelikt": 6,
-    "Raub": 50,
     "Sachbeschaedigung": 1,
     "Diebstahl": 2,
     "Brandstiftung": 4,
