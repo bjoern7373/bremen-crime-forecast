@@ -1,16 +1,16 @@
 {
-  "generated_for_date": "2026-12-10",
+  "generated_for_date": "2026-12-11",
   "horizon_days": 7,
   "k": 5,
-  "model_note": "Markiert sind die 5 Stadtteile mit dem höchsten Wert aus jüngster Häufung und Wochentags-Muster. Rückblick-Test über 328 Tage: In 65 % der Fälle gab es im markierten Stadtteil binnen 7 Tagen tatsächlich eine Meldung (bei zufälliger Auswahl: 34 %). Wer einfach immer die 5 Stadtteile mit den meisten Meldungen markiert, kommt allerdings auf 69 %: Die Prognose zeigt bisher vor allem, WO dauerhaft viel gemeldet wird – ein zeitliches Muster darüber hinaus ist noch nicht nachweisbar. Statistische Tendenz, keine Vorhersage einzelner Taten.",
+  "model_note": "Markiert sind die 5 Stadtteile mit dem höchsten Wert aus jüngster Häufung und Wochentags-Muster. Rückblick-Test über 329 Tage: In 66 % der Fälle gab es im markierten Stadtteil binnen 7 Tagen tatsächlich eine Meldung (bei zufälliger Auswahl: 34 %). Wer einfach immer die 5 Stadtteile mit den meisten Meldungen markiert, kommt allerdings auf 69 %: Die Prognose zeigt bisher vor allem, WO dauerhaft viel gemeldet wird – ein zeitliches Muster darüber hinaus ist noch nicht nachweisbar. Statistische Tendenz, keine Vorhersage einzelner Taten.",
   "hotspot_check": {
-    "n_test_days": 328,
-    "hit_rate": 0.654,
+    "n_test_days": 329,
+    "hit_rate": 0.655,
     "random": 0.339,
     "always_busiest": 0.688
   },
   "timing": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "levels": [
       50,
       80
@@ -19,34 +19,34 @@
     "check": {
       "offense": {
         "50": {
-          "n": 2979,
+          "n": 2996,
           "said": 0.507,
-          "came_true": 0.401
+          "came_true": 0.402
         },
         "80": {
-          "n": 2258,
+          "n": 2264,
           "said": 0.803,
           "came_true": 0.673
         }
       },
       "any": {
         "50": {
-          "n": 1333,
+          "n": 1339,
           "said": 0.538,
-          "came_true": 0.488
+          "came_true": 0.489
         },
         "80": {
-          "n": 1299,
+          "n": 1305,
           "said": 0.818,
-          "came_true": 0.764
+          "came_true": 0.765
         }
       }
     },
     "coverage": {
       "first_day": "2025-01-14",
-      "last_day": "2026-12-09",
-      "observed_days": 391,
-      "calendar_days": 695,
+      "last_day": "2026-12-10",
+      "observed_days": 392,
+      "calendar_days": 696,
       "holes": 7
     }
   },
@@ -60,7 +60,7 @@
       "elevated": true,
       "timing": {
         "any": {
-          "rate_per_30d": 11.42,
+          "rate_per_30d": 11.34,
           "p14": 0.99,
           "p30": 1.0,
           "t50": 2,
@@ -70,17 +70,17 @@
         "offenses": [
           {
             "category": "Raub",
-            "rate_per_30d": 1.64,
+            "rate_per_30d": 1.62,
             "p14": 0.52,
-            "p30": 0.79,
+            "p30": 0.78,
             "t50": 14,
             "t80": 32,
             "n_reports": 30
           },
           {
             "category": "Drogendelikt",
-            "rate_per_30d": 1.61,
-            "p14": 0.52,
+            "rate_per_30d": 1.59,
+            "p14": 0.51,
             "p30": 0.78,
             "t50": 14,
             "t80": 33,
@@ -88,9 +88,9 @@
           },
           {
             "category": "Waffendelikt",
-            "rate_per_30d": 1.17,
+            "rate_per_30d": 1.16,
             "p14": 0.41,
-            "p30": 0.67,
+            "p30": 0.66,
             "t50": 19,
             "t80": 46,
             "n_reports": 16
@@ -102,12 +102,12 @@
       "stadtteil": "Neustadt",
       "lat": 53.06954,
       "lon": 8.79284,
-      "score": 0.608,
+      "score": 0.561,
       "rank": 2,
       "elevated": true,
       "timing": {
         "any": {
-          "rate_per_30d": 7.12,
+          "rate_per_30d": 7.07,
           "p14": 0.96,
           "p30": 1.0,
           "t50": 3,
@@ -117,7 +117,7 @@
         "offenses": [
           {
             "category": "Raub",
-            "rate_per_30d": 0.93,
+            "rate_per_30d": 0.92,
             "p14": 0.34,
             "p30": 0.58,
             "t50": 24,
@@ -126,11 +126,11 @@
           },
           {
             "category": "Sachbeschaedigung",
-            "rate_per_30d": 0.79,
+            "rate_per_30d": 0.78,
             "p14": 0.3,
             "p30": 0.52,
-            "t50": 28,
-            "t80": 71,
+            "t50": 29,
+            "t80": 72,
             "n_reports": 12
           },
           {
@@ -139,7 +139,7 @@
             "p14": 0.27,
             "p30": 0.48,
             "t50": 33,
-            "t80": 82,
+            "t80": 83,
             "n_reports": 9
           }
         ]
@@ -149,12 +149,12 @@
       "stadtteil": "Walle",
       "lat": 53.10287,
       "lon": 8.78305,
-      "score": 0.432,
+      "score": 0.534,
       "rank": 3,
       "elevated": true,
       "timing": {
         "any": {
-          "rate_per_30d": 5.13,
+          "rate_per_30d": 5.09,
           "p14": 0.9,
           "p30": 0.99,
           "t50": 5,
@@ -164,20 +164,20 @@
         "offenses": [
           {
             "category": "Drogendelikt",
-            "rate_per_30d": 0.45,
+            "rate_per_30d": 0.44,
             "p14": 0.18,
             "p30": 0.34,
-            "t50": 52,
-            "t80": 139,
+            "t50": 53,
+            "t80": 141,
             "n_reports": 10
           },
           {
             "category": "Raub",
-            "rate_per_30d": 0.72,
+            "rate_per_30d": 0.71,
             "p14": 0.28,
             "p30": 0.49,
-            "t50": 31,
-            "t80": 78,
+            "t50": 32,
+            "t80": 79,
             "n_reports": 8
           },
           {
@@ -186,55 +186,8 @@
             "p14": 0.27,
             "p30": 0.47,
             "t50": 33,
-            "t80": 84,
+            "t80": 83,
             "n_reports": 7
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Osterholz",
-      "lat": 53.05551,
-      "lon": 8.95071,
-      "score": 0.327,
-      "rank": 4,
-      "elevated": true,
-      "timing": {
-        "any": {
-          "rate_per_30d": 2.36,
-          "p14": 0.65,
-          "p30": 0.88,
-          "t50": 10,
-          "t80": 23,
-          "n_reports": 29
-        },
-        "offenses": [
-          {
-            "category": "Raub",
-            "rate_per_30d": 0.37,
-            "p14": 0.16,
-            "p30": 0.3,
-            "t50": 64,
-            "t80": 175,
-            "n_reports": 4
-          },
-          {
-            "category": "Einbruch",
-            "rate_per_30d": 0.33,
-            "p14": 0.14,
-            "p30": 0.27,
-            "t50": 73,
-            "t80": null,
-            "n_reports": 3
-          },
-          {
-            "category": "Drogendelikt",
-            "rate_per_30d": 0.25,
-            "p14": 0.11,
-            "p30": 0.21,
-            "t50": 102,
-            "t80": null,
-            "n_reports": 3
           }
         ]
       }
@@ -243,22 +196,22 @@
       "stadtteil": "Östliche Vorstadt",
       "lat": 53.07023,
       "lon": 8.84098,
-      "score": 0.321,
-      "rank": 5,
+      "score": 0.366,
+      "rank": 4,
       "elevated": true,
       "timing": {
         "any": {
-          "rate_per_30d": 3.88,
+          "rate_per_30d": 3.86,
           "p14": 0.82,
           "p30": 0.97,
           "t50": 6,
-          "t80": 13,
+          "t80": 14,
           "n_reports": 52
         },
         "offenses": [
           {
             "category": "Drogendelikt",
-            "rate_per_30d": 0.78,
+            "rate_per_30d": 0.77,
             "p14": 0.3,
             "p30": 0.52,
             "t50": 29,
@@ -270,18 +223,112 @@
             "rate_per_30d": 0.46,
             "p14": 0.19,
             "p30": 0.35,
-            "t50": 50,
-            "t80": 133,
+            "t50": 51,
+            "t80": 134,
             "n_reports": 6
           },
           {
             "category": "Koerperverletzung",
-            "rate_per_30d": 0.39,
+            "rate_per_30d": 0.4,
             "p14": 0.16,
             "p30": 0.31,
             "t50": 60,
-            "t80": 163,
+            "t80": 162,
             "n_reports": 5
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Hemelingen",
+      "lat": 53.05557,
+      "lon": 8.88431,
+      "score": 0.308,
+      "rank": 5,
+      "elevated": true,
+      "timing": {
+        "any": {
+          "rate_per_30d": 1.96,
+          "p14": 0.58,
+          "p30": 0.83,
+          "t50": 11,
+          "t80": 27,
+          "n_reports": 37
+        },
+        "offenses": [
+          {
+            "category": "Raub",
+            "rate_per_30d": 0.19,
+            "p14": 0.08,
+            "p30": 0.16,
+            "t50": 142,
+            "t80": null,
+            "n_reports": 5
+          },
+          {
+            "category": "Koerperverletzung",
+            "rate_per_30d": 0.09,
+            "p14": 0.04,
+            "p30": 0.08,
+            "t50": null,
+            "t80": null,
+            "n_reports": 5
+          },
+          {
+            "category": "Drogendelikt",
+            "rate_per_30d": 0.13,
+            "p14": 0.06,
+            "p30": 0.11,
+            "t50": null,
+            "t80": null,
+            "n_reports": 3
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Vegesack",
+      "lat": 53.17052,
+      "lon": 8.62388,
+      "score": 0.305,
+      "rank": 6,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 2.22,
+          "p14": 0.63,
+          "p30": 0.87,
+          "t50": 10,
+          "t80": 24,
+          "n_reports": 31
+        },
+        "offenses": [
+          {
+            "category": "Einbruch",
+            "rate_per_30d": 0.59,
+            "p14": 0.23,
+            "p30": 0.43,
+            "t50": 39,
+            "t80": 99,
+            "n_reports": 10
+          },
+          {
+            "category": "Raub",
+            "rate_per_30d": 0.3,
+            "p14": 0.13,
+            "p30": 0.25,
+            "t50": 80,
+            "t80": null,
+            "n_reports": 4
+          },
+          {
+            "category": "Waffendelikt",
+            "rate_per_30d": 0.22,
+            "p14": 0.1,
+            "p30": 0.19,
+            "t50": 115,
+            "t80": null,
+            "n_reports": 4
           }
         ]
       }
@@ -290,13 +337,13 @@
       "stadtteil": "Obervieland",
       "lat": 53.03885,
       "lon": 8.83796,
-      "score": 0.315,
-      "rank": 6,
+      "score": 0.28,
+      "rank": 7,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 2.54,
-          "p14": 0.68,
+          "rate_per_30d": 2.52,
+          "p14": 0.67,
           "p30": 0.9,
           "t50": 9,
           "t80": 21,
@@ -308,16 +355,16 @@
             "rate_per_30d": 0.41,
             "p14": 0.17,
             "p30": 0.32,
-            "t50": 57,
-            "t80": 154,
+            "t50": 58,
+            "t80": 156,
             "n_reports": 5
           },
           {
             "category": "Drogendelikt",
             "rate_per_30d": 0.27,
             "p14": 0.12,
-            "p30": 0.23,
-            "t50": 91,
+            "p30": 0.22,
+            "t50": 92,
             "t80": null,
             "n_reports": 3
           },
@@ -334,15 +381,62 @@
       }
     },
     {
-      "stadtteil": "Gröpelingen",
-      "lat": 53.11671,
-      "lon": 8.76305,
-      "score": 0.188,
-      "rank": 7,
+      "stadtteil": "Osterholz",
+      "lat": 53.05551,
+      "lon": 8.95071,
+      "score": 0.254,
+      "rank": 8,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 2.7,
+          "rate_per_30d": 2.34,
+          "p14": 0.65,
+          "p30": 0.88,
+          "t50": 10,
+          "t80": 23,
+          "n_reports": 29
+        },
+        "offenses": [
+          {
+            "category": "Raub",
+            "rate_per_30d": 0.37,
+            "p14": 0.15,
+            "p30": 0.29,
+            "t50": 65,
+            "t80": 178,
+            "n_reports": 4
+          },
+          {
+            "category": "Einbruch",
+            "rate_per_30d": 0.33,
+            "p14": 0.14,
+            "p30": 0.26,
+            "t50": 74,
+            "t80": null,
+            "n_reports": 3
+          },
+          {
+            "category": "Drogendelikt",
+            "rate_per_30d": 0.24,
+            "p14": 0.11,
+            "p30": 0.21,
+            "t50": 103,
+            "t80": null,
+            "n_reports": 3
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Gröpelingen",
+      "lat": 53.11671,
+      "lon": 8.76305,
+      "score": 0.154,
+      "rank": 9,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 2.68,
           "p14": 0.7,
           "p30": 0.91,
           "t50": 8,
@@ -352,19 +446,19 @@
         "offenses": [
           {
             "category": "Raub",
-            "rate_per_30d": 0.5,
+            "rate_per_30d": 0.49,
             "p14": 0.2,
             "p30": 0.37,
-            "t50": 46,
-            "t80": 121,
+            "t50": 47,
+            "t80": 123,
             "n_reports": 10
           },
           {
             "category": "Einbruch",
-            "rate_per_30d": 0.36,
+            "rate_per_30d": 0.35,
             "p14": 0.15,
             "p30": 0.28,
-            "t50": 67,
+            "t50": 68,
             "t80": null,
             "n_reports": 7
           },
@@ -373,7 +467,7 @@
             "rate_per_30d": 0.21,
             "p14": 0.09,
             "p30": 0.18,
-            "t50": 121,
+            "t50": 123,
             "t80": null,
             "n_reports": 5
           }
@@ -384,25 +478,25 @@
       "stadtteil": "Schwachhausen",
       "lat": 53.08543,
       "lon": 8.83631,
-      "score": 0.165,
-      "rank": 8,
+      "score": 0.148,
+      "rank": 10,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 2.48,
+          "rate_per_30d": 2.46,
           "p14": 0.67,
           "p30": 0.89,
           "t50": 9,
-          "t80": 21,
+          "t80": 22,
           "n_reports": 32
         },
         "offenses": [
           {
             "category": "Koerperverletzung",
             "rate_per_30d": 0.32,
-            "p14": 0.13,
+            "p14": 0.14,
             "p30": 0.26,
-            "t50": 76,
+            "t50": 75,
             "t80": null,
             "n_reports": 5
           },
@@ -411,7 +505,7 @@
             "rate_per_30d": 0.28,
             "p14": 0.12,
             "p30": 0.23,
-            "t50": 88,
+            "t50": 89,
             "t80": null,
             "n_reports": 3
           },
@@ -420,148 +514,7 @@
             "rate_per_30d": 0.23,
             "p14": 0.1,
             "p30": 0.2,
-            "t50": 110,
-            "t80": null,
-            "n_reports": 3
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Hemelingen",
-      "lat": 53.05557,
-      "lon": 8.88431,
-      "score": 0.154,
-      "rank": 9,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 1.77,
-          "p14": 0.54,
-          "p30": 0.8,
-          "t50": 13,
-          "t80": 31,
-          "n_reports": 36
-        },
-        "offenses": [
-          {
-            "category": "Raub",
-            "rate_per_30d": 0.18,
-            "p14": 0.08,
-            "p30": 0.15,
-            "t50": 152,
-            "t80": null,
-            "n_reports": 5
-          },
-          {
-            "category": "Koerperverletzung",
-            "rate_per_30d": 0.08,
-            "p14": 0.03,
-            "p30": 0.07,
-            "t50": null,
-            "t80": null,
-            "n_reports": 5
-          },
-          {
-            "category": "Drogendelikt",
-            "rate_per_30d": 0.12,
-            "p14": 0.05,
-            "p30": 0.11,
-            "t50": null,
-            "t80": null,
-            "n_reports": 3
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Vegesack",
-      "lat": 53.17052,
-      "lon": 8.62388,
-      "score": 0.148,
-      "rank": 10,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 2.03,
-          "p14": 0.6,
-          "p30": 0.84,
-          "t50": 11,
-          "t80": 26,
-          "n_reports": 30
-        },
-        "offenses": [
-          {
-            "category": "Einbruch",
-            "rate_per_30d": 0.59,
-            "p14": 0.23,
-            "p30": 0.42,
-            "t50": 39,
-            "t80": 100,
-            "n_reports": 10
-          },
-          {
-            "category": "Raub",
-            "rate_per_30d": 0.3,
-            "p14": 0.13,
-            "p30": 0.24,
-            "t50": 83,
-            "t80": null,
-            "n_reports": 4
-          },
-          {
-            "category": "Waffendelikt",
-            "rate_per_30d": 0.22,
-            "p14": 0.09,
-            "p30": 0.19,
-            "t50": 118,
-            "t80": null,
-            "n_reports": 4
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Huchting",
-      "lat": 53.05194,
-      "lon": 8.7423,
-      "score": 0.131,
-      "rank": 11,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 1.47,
-          "p14": 0.48,
-          "p30": 0.74,
-          "t50": 15,
-          "t80": 37,
-          "n_reports": 20
-        },
-        "offenses": [
-          {
-            "category": "Koerperverletzung",
-            "rate_per_30d": 0.26,
-            "p14": 0.11,
-            "p30": 0.22,
-            "t50": 95,
-            "t80": null,
-            "n_reports": 4
-          },
-          {
-            "category": "Sachbeschaedigung",
-            "rate_per_30d": 0.23,
-            "p14": 0.1,
-            "p30": 0.19,
             "t50": 111,
-            "t80": null,
-            "n_reports": 4
-          },
-          {
-            "category": "Raub",
-            "rate_per_30d": 0.12,
-            "p14": 0.05,
-            "p30": 0.11,
-            "t50": null,
             "t80": null,
             "n_reports": 3
           }
@@ -572,43 +525,43 @@
       "stadtteil": "Findorff",
       "lat": 53.09468,
       "lon": 8.80828,
-      "score": 0.1,
-      "rank": 12,
+      "score": 0.14,
+      "rank": 11,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 2.37,
+          "rate_per_30d": 2.36,
           "p14": 0.65,
           "p30": 0.88,
           "t50": 10,
-          "t80": 22,
+          "t80": 23,
           "n_reports": 27
         },
         "offenses": [
           {
             "category": "Raub",
-            "rate_per_30d": 0.81,
-            "p14": 0.31,
+            "rate_per_30d": 0.8,
+            "p14": 0.3,
             "p30": 0.53,
             "t50": 28,
-            "t80": 69,
+            "t80": 70,
             "n_reports": 10
           },
           {
             "category": "Diebstahl",
             "rate_per_30d": 0.3,
             "p14": 0.13,
-            "p30": 0.25,
-            "t50": 82,
+            "p30": 0.24,
+            "t50": 83,
             "t80": null,
             "n_reports": 4
           },
           {
             "category": "Einbruch",
-            "rate_per_30d": 0.27,
+            "rate_per_30d": 0.26,
             "p14": 0.11,
             "p30": 0.22,
-            "t50": 94,
+            "t50": 95,
             "t80": null,
             "n_reports": 3
           }
@@ -619,16 +572,16 @@
       "stadtteil": "Oberneuland",
       "lat": 53.08986,
       "lon": 8.93691,
-      "score": 0.089,
-      "rank": 13,
+      "score": 0.109,
+      "rank": 12,
       "elevated": false,
       "timing": {
         "any": {
           "rate_per_30d": 0.63,
-          "p14": 0.25,
-          "p30": 0.44,
-          "t50": 37,
-          "t80": 101,
+          "p14": 0.24,
+          "p30": 0.43,
+          "t50": 38,
+          "t80": 102,
           "n_reports": 4
         },
         "offenses": [
@@ -663,15 +616,109 @@
       }
     },
     {
-      "stadtteil": "Horn-Lehe",
-      "lat": 53.10362,
-      "lon": 8.88188,
-      "score": 0.074,
+      "stadtteil": "Burglesum",
+      "lat": 53.16109,
+      "lon": 8.69172,
+      "score": 0.078,
+      "rank": 13,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 1.45,
+          "p14": 0.47,
+          "p30": 0.73,
+          "t50": 16,
+          "t80": 38,
+          "n_reports": 19
+        },
+        "offenses": [
+          {
+            "category": "Raub",
+            "rate_per_30d": 0.35,
+            "p14": 0.15,
+            "p30": 0.28,
+            "t50": 68,
+            "t80": null,
+            "n_reports": 5
+          },
+          {
+            "category": "Einbruch",
+            "rate_per_30d": 0.24,
+            "p14": 0.1,
+            "p30": 0.2,
+            "t50": null,
+            "t80": null,
+            "n_reports": 2
+          },
+          {
+            "category": "Koerperverletzung",
+            "rate_per_30d": 0.07,
+            "p14": 0.03,
+            "p30": 0.06,
+            "t50": null,
+            "t80": null,
+            "n_reports": 2
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Woltmershausen",
+      "lat": 53.07963,
+      "lon": 8.77022,
+      "score": 0.077,
       "rank": 14,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 0.86,
+          "rate_per_30d": 1.04,
+          "p14": 0.37,
+          "p30": 0.61,
+          "t50": 22,
+          "t80": 55,
+          "n_reports": 17
+        },
+        "offenses": [
+          {
+            "category": "Waffendelikt",
+            "rate_per_30d": 0.3,
+            "p14": 0.13,
+            "p30": 0.24,
+            "t50": 83,
+            "t80": null,
+            "n_reports": 6
+          },
+          {
+            "category": "Einbruch",
+            "rate_per_30d": 0.1,
+            "p14": 0.04,
+            "p30": 0.09,
+            "t50": null,
+            "t80": null,
+            "n_reports": 3
+          },
+          {
+            "category": "Sachbeschaedigung",
+            "rate_per_30d": 0.1,
+            "p14": 0.04,
+            "p30": 0.09,
+            "t50": null,
+            "t80": null,
+            "n_reports": 1
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Horn-Lehe",
+      "lat": 53.10362,
+      "lon": 8.88188,
+      "score": 0.077,
+      "rank": 15,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 0.85,
           "p14": 0.32,
           "p30": 0.54,
           "t50": 27,
@@ -684,13 +731,13 @@
             "rate_per_30d": 0.28,
             "p14": 0.12,
             "p30": 0.23,
-            "t50": 89,
+            "t50": 90,
             "t80": null,
             "n_reports": 6
           },
           {
             "category": "Einbruch",
-            "rate_per_30d": 0.05,
+            "rate_per_30d": 0.04,
             "p14": 0.02,
             "p30": 0.04,
             "t50": null,
@@ -710,62 +757,15 @@
       }
     },
     {
-      "stadtteil": "Woltmershausen",
-      "lat": 53.07963,
-      "lon": 8.77022,
-      "score": 0.056,
-      "rank": 15,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 1.05,
-          "p14": 0.37,
-          "p30": 0.61,
-          "t50": 22,
-          "t80": 55,
-          "n_reports": 17
-        },
-        "offenses": [
-          {
-            "category": "Waffendelikt",
-            "rate_per_30d": 0.3,
-            "p14": 0.13,
-            "p30": 0.24,
-            "t50": 82,
-            "t80": null,
-            "n_reports": 6
-          },
-          {
-            "category": "Einbruch",
-            "rate_per_30d": 0.1,
-            "p14": 0.05,
-            "p30": 0.09,
-            "t50": null,
-            "t80": null,
-            "n_reports": 3
-          },
-          {
-            "category": "Sachbeschaedigung",
-            "rate_per_30d": 0.1,
-            "p14": 0.04,
-            "p30": 0.09,
-            "t50": null,
-            "t80": null,
-            "n_reports": 1
-          }
-        ]
-      }
-    },
-    {
       "stadtteil": "Blumenthal",
       "lat": 53.18179,
       "lon": 8.57263,
-      "score": 0.038,
+      "score": 0.04,
       "rank": 16,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 0.95,
+          "rate_per_30d": 0.94,
           "p14": 0.34,
           "p30": 0.58,
           "t50": 24,
@@ -785,7 +785,7 @@
           {
             "category": "Raub",
             "rate_per_30d": 0.15,
-            "p14": 0.07,
+            "p14": 0.06,
             "p30": 0.13,
             "t50": null,
             "t80": null,
@@ -804,15 +804,109 @@
       }
     },
     {
-      "stadtteil": "Vahr",
-      "lat": 53.07865,
-      "lon": 8.87757,
-      "score": 0.019,
+      "stadtteil": "Häfen",
+      "lat": 53.1125,
+      "lon": 8.73417,
+      "score": 0.039,
       "rank": 17,
       "elevated": false,
       "timing": {
         "any": {
-          "rate_per_30d": 0.96,
+          "rate_per_30d": 0.7,
+          "p14": 0.27,
+          "p30": 0.47,
+          "t50": 34,
+          "t80": 89,
+          "n_reports": 7
+        },
+        "offenses": [
+          {
+            "category": "Toetungsdelikt",
+            "rate_per_30d": 0.11,
+            "p14": 0.05,
+            "p30": 0.1,
+            "t50": null,
+            "t80": null,
+            "n_reports": 1
+          },
+          {
+            "category": "Waffendelikt",
+            "rate_per_30d": 0.06,
+            "p14": 0.02,
+            "p30": 0.05,
+            "t50": null,
+            "t80": null,
+            "n_reports": 1
+          },
+          {
+            "category": "Verkehrsunfall",
+            "rate_per_30d": 0.05,
+            "p14": 0.02,
+            "p30": 0.05,
+            "t50": null,
+            "t80": null,
+            "n_reports": 1
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Huchting",
+      "lat": 53.05194,
+      "lon": 8.7423,
+      "score": 0.021,
+      "rank": 18,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 1.46,
+          "p14": 0.48,
+          "p30": 0.74,
+          "t50": 15,
+          "t80": 38,
+          "n_reports": 20
+        },
+        "offenses": [
+          {
+            "category": "Koerperverletzung",
+            "rate_per_30d": 0.26,
+            "p14": 0.11,
+            "p30": 0.22,
+            "t50": 95,
+            "t80": null,
+            "n_reports": 4
+          },
+          {
+            "category": "Sachbeschaedigung",
+            "rate_per_30d": 0.23,
+            "p14": 0.1,
+            "p30": 0.19,
+            "t50": 113,
+            "t80": null,
+            "n_reports": 4
+          },
+          {
+            "category": "Raub",
+            "rate_per_30d": 0.12,
+            "p14": 0.05,
+            "p30": 0.11,
+            "t50": null,
+            "t80": null,
+            "n_reports": 3
+          }
+        ]
+      }
+    },
+    {
+      "stadtteil": "Vahr",
+      "lat": 53.07865,
+      "lon": 8.87757,
+      "score": 0.019,
+      "rank": 19,
+      "elevated": false,
+      "timing": {
+        "any": {
+          "rate_per_30d": 0.95,
           "p14": 0.35,
           "p30": 0.58,
           "t50": 24,
@@ -825,7 +919,7 @@
             "rate_per_30d": 0.16,
             "p14": 0.07,
             "p30": 0.14,
-            "t50": 179,
+            "t50": null,
             "t80": null,
             "n_reports": 5
           },
@@ -855,7 +949,7 @@
       "lat": 53.1253,
       "lon": 8.90504,
       "score": 0.012,
-      "rank": 18,
+      "rank": 20,
       "elevated": false,
       "timing": {
         "any": {
@@ -869,8 +963,8 @@
         "offenses": [
           {
             "category": "Einbruch",
-            "rate_per_30d": 0.13,
-            "p14": 0.06,
+            "rate_per_30d": 0.12,
+            "p14": 0.05,
             "p30": 0.11,
             "t50": null,
             "t80": null,
@@ -879,102 +973,8 @@
           {
             "category": "Toetungsdelikt",
             "rate_per_30d": 0.03,
-            "p14": 0.02,
+            "p14": 0.01,
             "p30": 0.03,
-            "t50": null,
-            "t80": null,
-            "n_reports": 1
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Burglesum",
-      "lat": 53.16109,
-      "lon": 8.69172,
-      "score": 0.001,
-      "rank": 19,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 1.45,
-          "p14": 0.48,
-          "p30": 0.73,
-          "t50": 16,
-          "t80": 38,
-          "n_reports": 19
-        },
-        "offenses": [
-          {
-            "category": "Raub",
-            "rate_per_30d": 0.36,
-            "p14": 0.15,
-            "p30": 0.28,
-            "t50": 67,
-            "t80": null,
-            "n_reports": 5
-          },
-          {
-            "category": "Einbruch",
-            "rate_per_30d": 0.24,
-            "p14": 0.1,
-            "p30": 0.2,
-            "t50": null,
-            "t80": null,
-            "n_reports": 2
-          },
-          {
-            "category": "Koerperverletzung",
-            "rate_per_30d": 0.07,
-            "p14": 0.03,
-            "p30": 0.06,
-            "t50": null,
-            "t80": null,
-            "n_reports": 2
-          }
-        ]
-      }
-    },
-    {
-      "stadtteil": "Häfen",
-      "lat": 53.1125,
-      "lon": 8.73417,
-      "score": 0.0,
-      "rank": 20,
-      "elevated": false,
-      "timing": {
-        "any": {
-          "rate_per_30d": 0.7,
-          "p14": 0.27,
-          "p30": 0.47,
-          "t50": 33,
-          "t80": 88,
-          "n_reports": 7
-        },
-        "offenses": [
-          {
-            "category": "Toetungsdelikt",
-            "rate_per_30d": 0.11,
-            "p14": 0.05,
-            "p30": 0.1,
-            "t50": null,
-            "t80": null,
-            "n_reports": 1
-          },
-          {
-            "category": "Waffendelikt",
-            "rate_per_30d": 0.06,
-            "p14": 0.03,
-            "p30": 0.05,
-            "t50": null,
-            "t80": null,
-            "n_reports": 1
-          },
-          {
-            "category": "Verkehrsunfall",
-            "rate_per_30d": 0.05,
-            "p14": 0.02,
-            "p30": 0.05,
             "t50": null,
             "t80": null,
             "n_reports": 1
