@@ -766,7 +766,9 @@ date,weekday,is_weekend,is_public_holiday,public_holiday_name,school_holiday_nam
 2026-12-04,4,False,False,,,Weihnachtsmarkt,False,False,1.7,-0.6,0.0,9.8,16.15
 2026-12-05,5,True,False,,,Weihnachtsmarkt,False,False,0.6,-2.1,0.0,11.0,16.15
 2026-12-06,6,True,False,,,Weihnachtsmarkt,False,False,2.1,-2.4,0.0,6.6,16.133333333333333
-2026-12-07,0,False,False,,,Weihnachtsmarkt,False,False,6.3,2.1,0.3,15.7,16.133333333333333
-2026-12-08,1,False,False,,,Weihnachtsmarkt,False,False,8.1,4.6,7.8,17.3,16.133333333333333
+2026-12-07,0,False,False,,,Weihnachtsmarkt,False,False,6.0,0.9,0.2,19.3,16.133333333333333
+2026-12-08,1,False,False,,,Weihnachtsmarkt,False,False,7.3,5.0,8.3,23.2,16.133333333333333
 2026-12-09,2,False,False,,,Weihnachtsmarkt,False,False,9.1,4.6,9.0,17.0,16.116666666666667
 2026-12-10,3,False,False,,,Weihnachtsmarkt,False,False,10.2,3.7,7.6,21.9,16.116666666666667
+2026-12-11,4,False,False,,,Weihnachtsmarkt,False,False,5.3,1.0,7.0,21.4,16.116666666666667
+2026-12-12,5,True,False,,,Weihnachtsmarkt,False,False,5.8,-0.0,0.0,15.5,16.116666666666667
