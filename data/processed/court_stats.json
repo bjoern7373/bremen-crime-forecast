@@ -1,7 +1,7 @@
 {
   "source": "Landgericht Bremen",
   "n_cases_since_2024": 117,
-  "n_matched_to_incidents": 1,
+  "n_matched_to_incidents": 6,
   "outcome_stage_counts": {
     "auftakt": 112,
     "rechtskraft": 4,

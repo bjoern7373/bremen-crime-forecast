@@ -1,5 +1,64 @@
 [
   {
+    "js_key": "18183/2026",
+    "confidence": "strasse_tag",
+    "category": "Toetungsdelikt",
+    "tat_date_min": "2026-03-12",
+    "tat_date_max": "2026-03-12",
+    "district": null,
+    "outcome_stage": "rechtskraft",
+    "outcome_summary": "freigesprochen",
+    "outcome_date": "2026-11-04",
+    "releases": [
+      {
+        "pm_id": "lg-2026-58",
+        "title": "Auftakt im Verfahren wegen versuchten Mordes",
+        "stage": "auftakt",
+        "publish_date": "2026-08-31",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2058-26%20Auftakt%20im%20Verfahren%20wegen%20versuchten%20Mordes.pdf"
+      },
+      {
+        "pm_id": "lg-2026-74",
+        "title": "Rechtskraft im Verfahren wegen versuchten Mordes",
+        "stage": "rechtskraft",
+        "publish_date": "2026-11-12",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2074-26%20Rechtskraft%20im%20Verfahren%20wegen%20versuchten%20Mordes.pdf"
+      }
+    ],
+    "matched_pm_ids": [
+      17726
+    ],
+    "pm_confidence": {
+      "17726": "strasse_tag"
+    }
+  },
+  {
+    "js_key": "28656/2026",
+    "confidence": "strasse_tag",
+    "category": "Koerperverletzung",
+    "tat_date_min": "2026-04-21",
+    "tat_date_max": "2026-04-21",
+    "district": null,
+    "outcome_stage": "auftakt",
+    "outcome_summary": null,
+    "outcome_date": null,
+    "releases": [
+      {
+        "pm_id": "lg-2026-66",
+        "title": "Auftakt im Verfahren wegen Totschlags",
+        "stage": "auftakt",
+        "publish_date": "2026-10-26",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2066-26%20Auftakt%20im%20Verfahren%20wegen%20Totschlags.pdf"
+      }
+    ],
+    "matched_pm_ids": [
+      32626
+    ],
+    "pm_confidence": {
+      "32626": "strasse_tag"
+    }
+  },
+  {
     "js_key": "19710/2026",
     "confidence": "strasse",
     "category": "Toetungsdelikt",
@@ -19,7 +78,90 @@
       }
     ],
     "matched_pm_ids": [
-      19126
-    ]
+      19126,
+      18926
+    ],
+    "pm_confidence": {
+      "19126": "strasse",
+      "18926": "strasse_tag"
+    }
+  },
+  {
+    "js_key": "900068/2025",
+    "confidence": "strasse_tag",
+    "category": "Koerperverletzung",
+    "tat_date_min": "2025-10-12",
+    "tat_date_max": "2025-10-12",
+    "district": null,
+    "outcome_stage": "auftakt",
+    "outcome_summary": null,
+    "outcome_date": null,
+    "releases": [
+      {
+        "pm_id": "lg-2026-22",
+        "title": "Auftakt im Verfahren wegen versuchten Totschlags u.a.11218",
+        "stage": "auftakt",
+        "publish_date": "2026-03-30",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2022-26%20Auftakt%20im%20Verfahren%20wegen%20versuchten%20Totschlags%20u.a.11218.pdf"
+      }
+    ],
+    "matched_pm_ids": [
+      67725
+    ],
+    "pm_confidence": {
+      "67725": "strasse_tag"
+    }
+  },
+  {
+    "js_key": "8180/2025",
+    "confidence": "strasse_tag",
+    "category": "Koerperverletzung",
+    "tat_date_min": "2025-01-24",
+    "tat_date_max": "2025-01-24",
+    "district": null,
+    "outcome_stage": "auftakt",
+    "outcome_summary": null,
+    "outcome_date": null,
+    "releases": [
+      {
+        "pm_id": "lg-2026-10",
+        "title": "Auftakt im Verfahren wegen versuchten Totschlags u.a",
+        "stage": "auftakt",
+        "publish_date": "2026-01-29",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2010-26%20Auftakt%20im%20Verfahren%20wegen%20versuchten%20Totschlags%20u.a.pdf"
+      }
+    ],
+    "matched_pm_ids": [
+      4925
+    ],
+    "pm_confidence": {
+      "4925": "strasse_tag"
+    }
+  },
+  {
+    "js_key": "36474/2025",
+    "confidence": "strasse_tag",
+    "category": "Koerperverletzung",
+    "tat_date_min": "2025-05-12",
+    "tat_date_max": "2025-05-12",
+    "district": null,
+    "outcome_stage": "auftakt",
+    "outcome_summary": null,
+    "outcome_date": null,
+    "releases": [
+      {
+        "pm_id": "lg-2025-56",
+        "title": "Auftakt im Verfahren wegen schwerer Körperverletzung",
+        "stage": "auftakt",
+        "publish_date": "2025-11-04",
+        "pdf_url": "https://www.landgericht.bremen.de/sixcms/media.php/13/PM%2056-25%20Auftakt%20im%20Verfahren%20wegen%20schwerer%20K%C3%B6rperverletzung.pdf"
+      }
+    ],
+    "matched_pm_ids": [
+      31925
+    ],
+    "pm_confidence": {
+      "31925": "strasse_tag"
+    }
   }
 ]
