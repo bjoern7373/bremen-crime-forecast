@@ -786,7 +786,8 @@ date,weekday,is_weekend,is_public_holiday,public_holiday_name,school_holiday_nam
 2026-12-24,3,False,False,,,,False,False,9.9,8.5,2.8,29.5,16.183333333333334
 2026-12-25,4,False,True,Erster Weihnachtstag,,,False,False,11.3,8.7,2.0,14.8,16.183333333333334
 2026-12-26,5,True,True,Zweiter Weihnachtstag,,,False,False,10.6,7.7,0.1,23.4,16.2
-2026-12-27,6,True,False,,,,False,False,8.9,5.8,1.1,24.4,16.216666666666665
-2026-12-28,0,False,False,,,,False,False,9.7,6.8,2.0,22.1,16.233333333333334
+2026-12-27,6,True,False,,,,False,False,9.1,4.9,1.4,32.7,16.216666666666665
+2026-12-28,0,False,False,,,,False,False,9.2,5.9,4.0,28.5,16.233333333333334
 2026-12-29,1,False,False,,,,False,False,7.8,7.0,0.0,20.9,16.233333333333334
 2026-12-30,2,False,False,,,,False,False,9.5,7.1,8.0,21.0,16.25
+2026-12-31,3,False,False,,,,False,False,7.1,3.4,1.8,19.6,16.266666666666666
